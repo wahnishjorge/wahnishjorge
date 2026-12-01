@@ -48,3 +48,17 @@ Senior Software Engineer with **over a decade** developing and shipping games ac
 <p align="center">
   👉 <a href="https://wahnishjorge.github.io"><b>See the full portfolio and resume</b></a>
 </p>
+
+---
+
+<sub>
+
+**Regarding images:** Game logos and artwork belong to their respective owners: Epic Games, Mediatonic, WorldWinner, Odisi Games, Electronic Arts.
+
+Fall Guys is a trademark and copyright of Mediatonic Limited / Epic Games, Inc. Shown for portfolio purposes only.
+
+Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.
+
+Images are included for easy reading, as these are projects I was involved in as a contractor in the past.
+
+</sub>
